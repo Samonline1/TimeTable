@@ -142,7 +142,7 @@ const TimeTable = () => {
                     <div className="h-screen w-screen lg:w-full bg-gray-950 text-white p-3 flex flex-col items-center pb-5">
                         <div className="flex flex-col justify-center items-center mb-4 p-5 gap-2 border-b border-gray-800 w-full">
                             <p className="text-2xl font-bold" onClick={() => navigate(`/`)}>
-                                JSU Exam Time Table
+                                Live Exam Time Table
                             </p>
                             <p className="uppercase text-gray-500  text-sm lg:text-md mb-3">
                                 Odd Semster examination 2025-2026
@@ -309,10 +309,10 @@ const TimeTable = () => {
                             </div>
                            <div className="w-full lg:w-[80%] flex justify-center items-center mt-5 pb-5 hover:scale-105 transition-all ">
                                             <a
-                      href="https://www.instagram.com/jsulabs"
+                      href="https://www.instagram.com/Xlabs"
                       className=" flex  justify-center w-full  p-1  rounded-xl text-gray-800 font-semibold tracking-wide hover:text-blue-400 text-gray-500 transition text-sm"
                     >
-                      Built by @JsuLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
+                      Built by @XLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
 </span>
                     </a>
                                         </div>

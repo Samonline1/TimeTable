@@ -67,7 +67,7 @@ const Home = () => {
   return (
     <div className="flex flex-col lg:flex-row h-screen w-screen bg-gray-950 text-white p-2 lg:p-10 ">
       <div className="lg:absolute flex flex-col justify-center items-center mb-4  gap-2 w-full lg:w-[90%] border-b border-gray-900 lg:m-0 mt-3">
-        <p className="text-2xl font-bold">JSU Exam Time Table</p>
+        <p className="text-2xl font-bold">Live Exam Time Table</p>
         <p className="uppercase text-gray-500 mb-5 text-sm lg:text-md">
           Odd Semster examination 2025-2026
         </p>
@@ -156,10 +156,10 @@ const Home = () => {
       )}
       <div className="w-full lg:w-[80%] flex justify-center items-center mt-10 pb-5 lg:hidden hover:scale-105 transition-all ">
         <a
-          href="https://www.instagram.com/jsulabs"
+          href="https://www.instagram.com/Xlabs"
           className=" flex  justify-center w-full  p-1  rounded-xl text-gray-800 font-semibold tracking-wide hover:text-blue-400 text-gray-500 transition text-sm"
         >
-          Built by @JsuLabs{" "}
+          Built by @XLabs{" "}
           <span className="px-2 flex  justify-center items-center ">
             <FaExternalLinkAlt />
           </span>

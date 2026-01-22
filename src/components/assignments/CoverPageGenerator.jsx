@@ -96,6 +96,7 @@ const generateSinglePDF = async (
   course,
   submittedToName,
   submittedToDesignation,
+  session,
   logoUrl
 ) => {
   const pdfDoc = await PDFDocument.create();
@@ -216,7 +217,7 @@ const generateSinglePDF = async (
   });
 
   y -= 30;
-  const sessionText = "Session: 2025-26";
+  const sessionText = `Session: ${session || "2025-26"}`;
   const sessionSize = 20;
   page.drawText(sessionText, {
     x:
@@ -266,7 +267,7 @@ const generateSinglePDF = async (
 
   let y_right = SUBMISSION_START_Y;
   page.drawText("Submitted By", {
-    x: SUB_BY_X,
+    x: SUB_BY_X - 20,
     y: y_right,
     size: 16,
     font: timesBoldFont,
@@ -274,26 +275,26 @@ const generateSinglePDF = async (
   });
 
   y_right -= LINE_HEIGHT_SM * 1.5;
-  page.drawText(`Student Name:`, {
-    x: SUB_BY_X,
+  page.drawText(``, {
+    x: SUB_BY_X - 20,
     y: y_right,
     size: 16,
     font: timesFont,
     color: TEXT_COLOR,
   });
   page.drawText(name, {
-    x: SUB_BY_X + VALUE_OFFSET,
-    y: y_right,
-    size: 16,
-    font: timesFont,
-    color: TEXT_COLOR,
+     x: SUB_BY_X - 20,
+      y: y_right,
+      size: 14,
+      font: timesFont,
+      color: TEXT_COLOR,
   });
 
 
   y_right -= LINE_HEIGHT_SM;
-    const EnrollmentDisplay = `Enrollment No: ${roll}`;
+    const EnrollmentDisplay = `${roll}`;
     page.drawText(EnrollmentDisplay, {
-      x: SUB_BY_X,
+      x: SUB_BY_X - 20,
       y: y_right,
       size: 14,
       font: timesFont,
@@ -302,7 +303,7 @@ const generateSinglePDF = async (
 
   if (course) {
     y_right -= LINE_HEIGHT_SM;
-    const courseDisplay = `Course: ${course}`;
+    const courseDisplay = `${course}`;
     page.drawText(courseDisplay, {
       x: SUB_BY_X,
       y: y_right,
@@ -326,6 +327,7 @@ const defaultDetails = [
     teacher: "Pradeep Kumar",
     designation: "Assistant Professor (CSE)",
     course: "",
+    session: "2025-26",
   },
 ];
 const defaultPreviewData = defaultDetails[0];
@@ -346,13 +348,15 @@ export default function Assignments() {
   const [customSubmittedToName, setCustomSubmittedToName] = useState("");
   const [customSubmittedToDesignation, setCustomSubmittedToDesignation] =
     useState("");
+  const [customSession, setCustomSession] = useState("");
 
   const isCustomFieldFilled =
     customTitle ||
     customCodeValue ||
     customSubject ||
     customSubmittedToName ||
-    customSubmittedToDesignation;
+    customSubmittedToDesignation ||
+    customSession;
 
   const getPreviewData = () => {
     if (isCustomFieldFilled) {
@@ -364,9 +368,10 @@ export default function Assignments() {
         teacher: customSubmittedToName || "Faculty Name",
         designation: customSubmittedToDesignation || "Designation",
         course: customCodeType === "labCode" ? customCourse : "",
+        session: customSession || "2025-26",
       };
     }
-    return defaultPreviewData;
+    return { ...defaultPreviewData, session: defaultPreviewData.session || "2025-26" };
   };
 
   const currentPreview = getPreviewData();
@@ -420,6 +425,7 @@ export default function Assignments() {
           finalCourse,
           finalSubmittedToName,
           finalSubmittedToDesignation,
+          customSession || "2025-26",
           jsLogo
         );
       } else {
@@ -468,6 +474,7 @@ export default function Assignments() {
             defaults.course,
             defaults.teacher,
             defaults.designation,
+            defaults.session || "2025-26",
             jsLogo
           );
         }
@@ -493,7 +500,7 @@ export default function Assignments() {
     
     
       <div className=" header-bar py-5 flex flex-col justify-center items-center mb-4 gap-2  border-b border-gray-900 mt-3">
-        <p className="text-2xl font-bold">JSU Front Page Generator</p>
+        <p className="text-2xl font-bold"> Front Page Generator</p>
         <p className="uppercase text-gray-500 mb-5 text-sm lg:text-md">
           Generate frontpage and download pdf
         </p>
@@ -508,7 +515,7 @@ export default function Assignments() {
         {error && <div className="assignment-error">{error}</div>}
 
         <div className="input-group">
-          <label className="assignment-label mandatory">Student Name</label>
+          <label className="assignment-label mandatory">Name</label>
           <input
             className="assignment-input"
             value={name}
@@ -539,6 +546,14 @@ export default function Assignments() {
             className="assignment-input"
             value={customSubject}
             onChange={(e) => setCustomSubject(e.target.value)}
+          />
+          
+          <label className="assignment-label">Session</label>
+          <input
+            className="assignment-input"
+            placeholder="e.g. 2025-26"
+            value={customSession}
+            onChange={(e) => setCustomSession(e.target.value)}
           />
         </div>
 
@@ -631,7 +646,7 @@ export default function Assignments() {
             <br />
 
             <div className="preview-subtext">J. S. UNIVERSITY, SHIKOHABAD</div>
-            <div className="preview-subtext">Session: 2025-26</div>
+            <div className="preview-subtext">Session: {customSession}</div>
 
             <br />
             <br />
@@ -650,7 +665,7 @@ export default function Assignments() {
               <div className="text-start">
                 <b>Submitted By</b>
                 <br />
-                Student Name: {name}
+               Name: {name}
                 <br />
                 Enrollment No: {roll}
                 {currentPreview.course &&
@@ -667,10 +682,10 @@ export default function Assignments() {
     </div>
     <div className="w-full lg:w-full flex justify-center items-center mt-10 pb-5  hover:scale-105 transition-all ">
                                             <a
-                      href="https://www.instagram.com/jsulabs"
+                      href="https://www.instagram.com/Xlabs"
                       className=" flex  justify-center w-full  p-1  rounded-xl text-gray-800 font-semibold tracking-wide hover:text-blue-400 text-gray-500 transition text-sm"
                     >
-                      Built by @JsuLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
+                      Built by @XLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
 </span>
                     </a>
                                         </div>

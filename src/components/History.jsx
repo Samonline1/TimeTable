@@ -85,10 +85,10 @@ const History = () => {
             </div>
             <div className="w-full lg:w-[80%] flex justify-center items-center mt-10 pb-5 hover:scale-105 transition-all ">
                                             <a
-                      href="https://www.instagram.com/jsulabs"
+                      href="https://www.instagram.com/Xlabs"
                       className=" flex  justify-center w-full  p-1  rounded-xl text-gray-800 font-semibold tracking-wide hover:text-blue-400 text-gray-500 transition text-sm"
                     >
-                      Built by @JsuLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
+                      Built by @XLabs <span className="px-2 flex  justify-center items-center "><FaExternalLinkAlt />
 </span>
                     </a>
                                         </div>
