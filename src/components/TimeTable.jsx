@@ -145,7 +145,7 @@ const TimeTable = () => {
                                 Live Exam Time Table
                             </p>
                             <p className="uppercase text-gray-500  text-sm lg:text-md mb-3">
-                                Odd Semster examination 2025-2026
+                                Even Semster examination 2025-2026
                             </p>
                         </div>
 
@@ -219,19 +219,19 @@ const TimeTable = () => {
                             <div className="flex gap-2 overflow-x-auto no-scrollbar w-[99.9%] lg:w-[80%]">
                                 <Calendar
                                     year={2025}
-                                    month={12}
+                                    month={4}
                                     examDate={semester?.subjects?.map((d) => d.Date)}
                                     CalDate={findSub}
                                 />
                                 <Calendar
                                     year={2026}
-                                    month={1}
+                                    month={5}
                                     examDate={semester?.subjects?.map((d) => d.Date)}
                                     CalDate={findSub}
                                 />
                                 <Calendar
                                     year={2026}
-                                    month={2}
+                                    month={6}
                                     examDate={semester?.subjects?.map((d) => d.Date)}
                                     CalDate={findSub}
                                 />

@@ -32,14 +32,19 @@ const Calendar = ({ year, month, examDate, CalDate }) => {
     // console.log(safeExamDate);
     
 
-    const examDays = safeExamDate
-        .filter((d) => {
-            const [y, m] = d.split("-").map(Number);
-            return y === year && m === month;
-        })
-        .map((d) => Number(d.split("-")[2])); // get the date number
+   const examDays = safeExamDate
+    .filter((d) => {
+        console.log("Checking:", d);
 
-    // console.log("examDays:", examDays.length);
+        const [y, m] = d.trim().split("-").map(Number);
+
+        console.log("Parsed:", { y, m, year, month });
+
+        return y === year && m === month;
+    })
+    .map((d) => Number(d.split("-")[2]));
+
+console.log("examDays:", examDays);
 
     // Add blank spaces before the first day - like in calender
     for (let i = 0; i < (firstDay === 0 ? 6 : firstDay - 1); i++) {

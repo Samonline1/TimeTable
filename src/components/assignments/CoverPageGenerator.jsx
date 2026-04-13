@@ -305,7 +305,7 @@ const generateSinglePDF = async (
     y_right -= LINE_HEIGHT_SM;
     const courseDisplay = `${course}`;
     page.drawText(courseDisplay, {
-      x: SUB_BY_X,
+      x: SUB_BY_X - 20,
       y: y_right,
       size: 14,
       font: timesFont,

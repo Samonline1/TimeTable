@@ -69,7 +69,7 @@ const Home = () => {
       <div className="lg:absolute flex flex-col justify-center items-center mb-4  gap-2 w-full lg:w-[90%] border-b border-gray-900 lg:m-0 mt-3">
         <p className="text-2xl font-bold">Live Exam Time Table</p>
         <p className="uppercase text-gray-500 mb-5 text-sm lg:text-md">
-          Odd Semster examination 2025-2026
+          Even Semster examination 2025-2026
         </p>
       </div>
 
