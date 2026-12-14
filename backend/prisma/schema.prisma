@@ -1,0 +1,521 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AdminRole {
+  SUPER_ADMIN
+  ADMIN
+  EDITOR
+}
+
+enum SessionStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum TimetableStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum RoomStatus {
+  ACTIVE
+  MAINTENANCE
+  INACTIVE
+}
+
+enum JobType {
+  FULL_TIME
+  INTERNSHIP
+  PART_TIME
+  CONTRACT
+  APPRENTICESHIP
+}
+
+enum JobStatus {
+  DRAFT
+  PUBLISHED
+  CLOSED
+  ARCHIVED
+}
+
+enum ImportType {
+  TIMETABLE
+  BUILDINGS
+  ROOMS
+}
+
+enum ImportMode {
+  CREATE
+  UPDATE
+  REPLACE
+}
+
+enum ImportStatus {
+  VALIDATED
+  COMMITTED
+  FAILED
+}
+
+enum NotificationCategory {
+  EMERGENCY
+  EXAM
+  GENERAL
+}
+
+enum ProjectStatus {
+  ACTIVE
+  CLOSED
+}
+
+enum LostFoundType {
+  LOST
+  FOUND
+}
+
+enum LostFoundStatus {
+  OPEN
+  CLAIMED
+  RESOLVED
+}
+
+model Admin {
+  id           String      @id @default(cuid())
+  email        String      @unique
+  name         String
+  passwordHash String
+  role         AdminRole   @default(ADMIN)
+  isActive     Boolean     @default(true)
+  tokenVersion Int         @default(0)
+  lastLoginAt  DateTime?
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+
+  importJobs    ImportJob[]
+  auditLogs     AuditLog[]
+  jobPostings   JobPosting[]
+  notifications Notification[]
+
+  @@index([email])
+}
+
+model AcademicSession {
+  id           String           @id @default(cuid())
+  code         String           @unique
+  academicYear String
+  semesterType String
+  examType     String           @default("END_SEMESTER")
+  title        String
+  startDate    DateTime         @db.Date
+  endDate      DateTime         @db.Date
+  status       SessionStatus    @default(DRAFT)
+  isCurrent    Boolean          @default(false)
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+
+  timetables   TimetableEntry[]
+
+  @@index([status, isCurrent])
+  @@index([academicYear])
+}
+
+model Program {
+  id         String           @id @default(cuid())
+  code       String           @unique
+  name       String
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+
+  branches   Branch[]
+  timetables TimetableEntry[]
+}
+
+model Branch {
+  id         String           @id @default(cuid())
+  programId  String
+  code       String
+  name       String
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+
+  program    Program          @relation(fields: [programId], references: [id], onDelete: Cascade)
+  semesters  Semester[]
+  timetables TimetableEntry[]
+
+  @@unique([programId, code])
+  @@index([programId])
+}
+
+model Semester {
+  id         String           @id @default(cuid())
+  branchId   String
+  code       String
+  label      String
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+
+  branch     Branch           @relation(fields: [branchId], references: [id], onDelete: Cascade)
+  timetables TimetableEntry[]
+
+  @@unique([branchId, code])
+  @@index([branchId])
+}
+
+model Subject {
+  id         String           @id @default(cuid())
+  code       String
+  name       String
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+
+  timetables TimetableEntry[]
+
+  @@unique([code, name])
+  @@index([code])
+}
+
+model TimetableEntry {
+  id          String          @id @default(cuid())
+  sessionId   String
+  programId   String
+  branchId    String
+  semesterId  String
+  subjectId   String
+  subjectCode String
+  subjectName String
+  examDate    DateTime        @db.Date
+  startTime   String
+  endTime     String
+  shift       String
+  examType    String          @default("REGULAR")
+  notes       String?
+  status      TimetableStatus @default(DRAFT)
+  publishedAt DateTime?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  session     AcademicSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  program     Program         @relation(fields: [programId], references: [id], onDelete: Cascade)
+  branch      Branch          @relation(fields: [branchId], references: [id], onDelete: Cascade)
+  semester    Semester        @relation(fields: [semesterId], references: [id], onDelete: Cascade)
+  subject     Subject         @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+
+  @@unique([sessionId, programId, branchId, semesterId, subjectCode, subjectName, examDate])
+  @@index([sessionId, branchId])
+  @@index([programId, branchId, semesterId])
+  @@index([examDate])
+  @@index([status])
+}
+
+model DailyExamStat {
+  id           String   @id @default(cuid())
+  examDate     DateTime @unique @db.Date @map("exam_date")
+  totalExams   Int      @default(0) @map("total_exams")
+  morningExams Int      @default(0) @map("morning_exams")
+  eveningExams Int      @default(0) @map("evening_exams")
+  computedAt   DateTime @default(now()) @map("computed_at")
+
+  @@map("daily_exam_stats")
+}
+
+model Building {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  name        String
+  description String?
+  imageUrl    String?
+  location    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  rooms       Room[]
+
+  @@index([code])
+}
+
+model Room {
+  id         String     @id @default(cuid())
+  buildingId String
+  roomNumber String
+  capacity   Int
+  floor      String?
+  imageUrl   String?
+  status     RoomStatus @default(ACTIVE)
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+
+  building   Building   @relation(fields: [buildingId], references: [id], onDelete: Cascade)
+  seatAllocations RoomSeatAllocation[]
+
+  @@unique([buildingId, roomNumber])
+  @@index([buildingId])
+}
+
+model RoomSeatAllocation {
+  id         String   @id @default(cuid())
+  roomId     String
+  rollNumber String
+  seatNumber String
+  examNote   String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  room       Room     @relation(fields: [roomId], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, rollNumber])
+  @@index([rollNumber])
+}
+
+model HelpContact {
+  id           String   @id @default(cuid())
+  role         String
+  department   String
+  email        String?
+  phone        String?
+  availability String?
+  notes        String?
+  sortOrder    Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model JobPosting {
+  id          String    @id @default(cuid())
+  title       String
+  company     String
+  role        String
+  location    String
+  jobType     JobType   @default(FULL_TIME)
+  eligibility String?
+  salary      String?
+  deadline    DateTime? @db.Date
+  applyUrl    String
+  description String
+  tags        String[]  @default([])
+  isPinned    Boolean   @default(false)
+  isUrgent    Boolean   @default(false)
+  status      JobStatus @default(PUBLISHED)
+  publishedAt DateTime?
+  createdById String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  createdBy   Admin?    @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@index([status, isPinned, publishedAt])
+  @@index([deadline])
+}
+
+model ImportJob {
+  id          String       @id @default(cuid())
+  type        ImportType
+  mode        ImportMode   @default(CREATE)
+  status      ImportStatus
+  fileName    String
+  totalRows   Int          @default(0)
+  validRows   Int          @default(0)
+  errorRows   Int          @default(0)
+  summaryJson Json?
+  errorsJson  Json?
+  adminId     String
+  createdAt   DateTime     @default(now())
+  committedAt DateTime?
+
+  admin       Admin        @relation(fields: [adminId], references: [id], onDelete: Restrict)
+
+  @@index([type, status])
+  @@index([adminId])
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  actorEmail String?
+  action     String
+  entityType String
+  entityId   String?
+  metadata   Json?
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  actor      Admin?   @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([entityType, entityId])
+  @@index([actorId])
+  @@index([createdAt])
+}
+
+model Notification {
+  id              String               @id @default(cuid())
+  title           String
+  message         String
+  category        NotificationCategory @default(GENERAL)
+  source          String?
+  imageUrl        String?              @map("image_url")
+  targetPrograms  String[]             @default([]) @map("target_programs")
+  targetBranches  String[]             @default([]) @map("target_branches")
+  targetSemesters String[]             @default([]) @map("target_semesters")
+  isGlobal        Boolean              @default(false) @map("is_global")
+  isActive        Boolean              @default(true) @map("is_active")
+  publishedAt     DateTime             @default(now()) @map("published_at")
+  createdById     String?              @map("created_by_id")
+  createdAt       DateTime             @default(now()) @map("created_at")
+  updatedAt       DateTime             @updatedAt @map("updated_at")
+
+  createdBy       Admin?               @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@index([isActive, category, publishedAt])
+  @@map("notifications")
+}
+
+// ==========================================
+// Mini Project: Project Partner Finder + Lost & Found
+// ==========================================
+
+model ProjectListing {
+  id             String        @id @default(cuid())
+  title          String
+  description    String
+  peopleRequired Int           @map("people_required")
+  rolesRequired  String[]      @default([]) @map("roles_required")
+  contactEmail   String        @map("contact_email")
+  contactPhone   String?       @map("contact_phone")
+  status         ProjectStatus @default(ACTIVE)
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  @@index([status, createdAt])
+  @@map("projects")
+}
+
+model LostFoundItem {
+  id                String          @id @default(cuid())
+  title             String
+  description       String
+  category          String
+  type              LostFoundType
+  imageUrl          String?         @map("image_url")
+  location          String
+  contactEmail      String          @map("contact_email")
+  contactPhone      String?         @map("contact_phone")
+  claimInstructions String          @map("claim_instructions")
+  status            LostFoundStatus @default(OPEN)
+  createdAt         DateTime        @default(now()) @map("created_at")
+  updatedAt         DateTime        @updatedAt @map("updated_at")
+
+  @@index([type, status, createdAt])
+  @@index([category])
+  @@map("lost_found_items")
+}
+
+// ==========================================
+// TrustHire — Job & Internship Research Analyzer
+// ==========================================
+
+model Company {
+  id                 String           @id @default(cuid())
+  name               String
+  website            String?
+  linkedinUrl        String?          @map("linkedin_url")
+  description        String?
+  verificationStatus String           @default("insufficient_data") @map("verification_status")
+  createdAt          DateTime         @default(now()) @map("created_at")
+  updatedAt          DateTime         @updatedAt @map("updated_at")
+
+  jobs               AnalyzedJob[]
+  researchSources    ResearchSource[]
+
+  @@index([name])
+  @@map("companies")
+}
+
+model AnalyzedJob {
+  id                 String           @id @default(cuid())
+  companyId          String           @map("company_id")
+  role               String
+  description        String
+  experience         String?
+  stipend            String?
+  requiredSkills     String[]         @default([]) @map("required_skills")
+  sourceUrl          String?          @map("source_url")
+  inputType          String           @map("input_type")
+  searchCount        Int              @default(1) @map("search_count")
+  createdAt          DateTime         @default(now()) @map("created_at")
+
+  company            Company          @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  researchSources    ResearchSource[]
+  analyses           JobAnalysis[]
+
+  @@index([companyId])
+  @@map("jobs")
+}
+
+model ResearchSource {
+  id          String       @id @default(cuid())
+  companyId   String       @map("company_id")
+  jobId       String?      @map("job_id")
+  sourceUrl   String       @map("source_url")
+  sourceType  String       @map("source_type")
+  summary     String
+  publishedAt DateTime?    @map("published_at")
+  retrievedAt DateTime     @default(now()) @map("retrieved_at")
+
+  company     Company      @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  job         AnalyzedJob? @relation(fields: [jobId], references: [id], onDelete: SetNull)
+
+  @@index([companyId])
+  @@index([jobId])
+  @@map("research_sources")
+}
+
+model JobAnalysis {
+  id              String      @id @default(cuid())
+  jobId           String      @map("job_id")
+  skillAnalysis   Json        @map("skill_analysis")
+  companyResearch Json        @map("company_research")
+  reviews         Json
+  recommendation  Json
+  createdAt       DateTime    @default(now()) @map("created_at")
+
+  job             AnalyzedJob @relation(fields: [jobId], references: [id], onDelete: Cascade)
+
+  @@index([jobId])
+  @@map("job_analyses")
+}
+
+model PortalSetting {
+  key       String   @id
+  enabled   Boolean  @default(false)
+  value     String?
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("portal_settings")
+}
+
+model AssignmentSubmission {
+  id                     String   @id @default(cuid())
+  studentName            String   @map("student_name")
+  rollNumber             String   @map("roll_number")
+  mode                   String   @default("CUSTOM")
+  title                  String?
+  subject                String?
+  codeType               String?  @map("code_type")
+  codeValue              String?  @map("code_value")
+  course                 String?
+  submittedToName        String?  @map("submitted_to_name")
+  submittedToDesignation String?  @map("submitted_to_designation")
+  session                String?
+  createdAt              DateTime @default(now()) @map("created_at")
+
+  @@index([createdAt])
+  @@index([rollNumber])
+  @@map("assignment_submissions")
+}
+

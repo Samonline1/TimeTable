@@ -1,0 +1,1165 @@
+{
+  "courses": [
+    {
+      "id": "btech",
+      "name": "Bachelor of Technology",
+      "branches": [
+        {
+          "id": "ce",
+          "name": "Civil Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BTAS202", "name": "Engineering Chemistry", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTAS203", "name": "Engineering Mathematics-II", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC201", "name": "Emerging Domain in Electronics Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME201", "name": "Fundamentals of Mechanical. Engineering & Mechatronics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTMC-202", "name": "Emerging Technology for Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTNC201", "name": "Soft Skill - II", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BTNC402", "name": "Python Programming", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTVE401", "name": "Universal Human Values", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE043", "name": "Energy Science & Engineering", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCE401", "name": "Materials, Testing & Construction Practices", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCE402", "name": "Introduction to Solid Mechanics", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCE403", "name": "Hydraulic Engineering and Machines", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BTNC602", "name": "Indian Tradition, Culture and Society", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTOE060", "name": "Idea to Business Model", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCE601", "name": "Design of Concrete Structures", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCE602", "name": "Transportation Engineering", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCE603", "name": "Environmental Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCE062", "name": "River Engineering", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BTHU801", "name": "Project Management & Entrepreneurship", "Date": "2026-04-06", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE081", "name": "Quality Management", "Date": "2026-04-07", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE821", "name": "Digital And Social Media Marketing", "Date": "2026-04-08", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cs",
+          "name": "Computer Science Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BTAS202", "name": "Engineering Chemistry", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTAS203", "name": "Engineering Mathematics-II", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC201", "name": "Emerging Domain in Electronics Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME201", "name": "Fundamentals of Mechanical. Engineering & Mechatronics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTMC-202", "name": "Emerging Technology for Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTNC201", "name": "Soft Skill - II", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BTNC402", "name": "Python Programming", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTVE401", "name": "Universal Human Values", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE043", "name": "Energy Science & Engineering", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCS-401", "name": "Operating Systems", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCS-402", "name": "Theory of Automata and Formal Languages", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCS-403", "name": "Microprocessor", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BTNC602", "name": "Indian Tradition, Culture and Society", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTOE060", "name": "Idea to Business Model", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCS601", "name": "Software Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCS602", "name": "Web Technology", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTCS603", "name": "Computer Networks", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTCS062", "name": "Image Processing", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BTHU801", "name": "Project Management & Entrepreneurship", "Date": "2026-04-06", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE081", "name": "Quality Management", "Date": "2026-04-07", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE821", "name": "Digital And Social Media Marketing", "Date": "2026-04-08", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "me",
+          "name": "Mechanical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BTAS202", "name": "Engineering Chemistry", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTAS203", "name": "Engineering Mathematics-II", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC201", "name": "Emerging Domain in Electronics Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME201", "name": "Fundamentals of Mechanical. Engineering & Mechatronics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTMC-202", "name": "Emerging Technology for Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTNC201", "name": "Soft Skill - II", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BTNC402", "name": "Python Programming", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTVE401", "name": "Universal Human Values", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE043", "name": "Energy Science & Engineering", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTME401", "name": "Applied Thermodynamics", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTME402", "name": "Engineering Mechanics", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTME403", "name": "Manufacturing Processes", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BTNC602", "name": "Indian Tradition, Culture and Society", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTOE060", "name": "Idea to Business Model", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME601", "name": "Refrigeration and Air Conditioning", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME602", "name": "Machine Design", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME603", "name": "Theory of Machine", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME061", "name": "Nondestructive Testing", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BTHU801", "name": "Project Management & Entrepreneurship", "Date": "2026-04-06", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE081", "name": "Quality Management", "Date": "2026-04-07", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE821", "name": "Digital And Social Media Marketing", "Date": "2026-04-08", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ee",
+          "name": "Electrical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BTAS202", "name": "Engineering Chemistry", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTAS203", "name": "Engineering Mathematics-II", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC201", "name": "Emerging Domain in Electronics Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME201", "name": "Fundamentals of Mechanical. Engineering & Mechatronics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTMC-202", "name": "Emerging Technology for Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTNC201", "name": "Soft Skill - II", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BTNC402", "name": "Python Programming", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTVE401", "name": "Universal Human Values", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE042", "name": "Material Science", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEE401", "name": "Digital Electronics", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEE402", "name": "Electrical Machines-I", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEE403", "name": "Networks Analysis & Synthesis", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BTNC602", "name": "Indian Tradition, Culture and Society", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTOE060", "name": "Idea to Business Model", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEE601", "name": "Power System-II", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEE602", "name": "Microprocessor and Microcontroller", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEE603", "name": "Power Electronics", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEE062", "name": "Electrical Machine Design", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BTHU801", "name": "Project Management & Entrepreneurship", "Date": "2026-04-06", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE081", "name": "Quality Management", "Date": "2026-04-07", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE821", "name": "Digital And Social Media Marketing", "Date": "2026-04-08", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ec",
+          "name": "Electronics & Communication Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BTAS202", "name": "Engineering Chemistry", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTAS203", "name": "Engineering Mathematics-II", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC201", "name": "Emerging Domain in Electronics Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTME201", "name": "Fundamentals of Mechanical. Engineering & Mechatronics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTMC-202", "name": "Emerging Technology for Engineering", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTNC201", "name": "Soft Skill - II", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BTNC402", "name": "Python Programming", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTVE401", "name": "Universal Human Values", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE043", "name": "Energy Science & Engineering", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEC-401", "name": "Communication Engineering", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEC-402", "name": "Analog Circuits", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEC-403", "name": "Signal System", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BTNC602", "name": "Indian Tradition, Culture and Society", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTOE060", "name": "Idea to Business Model", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC601", "name": "Digital Communication", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC602", "name": "Control System", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BTEC603", "name": "Antenna and Wave Propagation", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTEC062", "name": "Satellite Communication", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BTHU801", "name": "Project Management & Entrepreneurship", "Date": "2026-04-06", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE081", "name": "Quality Management", "Date": "2026-04-07", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BTOE821", "name": "Digital And Social Media Marketing", "Date": "2026-04-08", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bsc_ag",
+      "name": "B.Sc.(Ag)",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "AG-201", "name": "Fundamentals of Crop Physiology", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-202", "name": "Fundamentals of Plant Biochemistry", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-203", "name": "Fundamentals of Entomology-", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-204", "name": "Fundamentals of Agricultural Economics", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-205", "name": "Principles of Organic Fanning", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-206", "name": "Introductory Plant Pathology", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-207", "name": "Production Technology for Vegetables and Spices", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-208", "name": "Fundamentals of Agricultural Extension Education", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-209", "name": "Food Processing and Safety Issues", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-210", "name": "Human Values & Ethics", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "AG-401", "name": "Crop Production Technology II (Rabi Crop)", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-403", "name": "Principles of Seed Technology", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-404", "name": "Problematic Soils and Their Management", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-406", "name": "Renewable Energy and Green Technology", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-407", "name": "Production Technology for Ornamental Crops, MAPs and Landscaping", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-408", "name": "Entrepreneurship Development & Business Comm.", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-409", "name": "Introductory Agrometeorology & Climate Change", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-410", "name": "Agri-Informatics", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "AG-411", "name": "Poultry Production & Management", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "Ag-601", "name": "Farming System, Precision Farming & Sustainable Agriculture", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-602", "name": "Crop Improvement-II (Rabi crops)", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-603", "name": "Manures. Fertilizers and Soil Fertility Management", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-604", "name": "Farm Management, Production & Resource Economics", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-605", "name": "Diseases of Field and Horticultural Crops & their Management-", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-606", "name": "Post-harvest Management and Value Addition of Fruits and Vegetables", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-607", "name": "Watershed and Wasteland Management", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AG-608", "name": "Beneficial insects and Pest of Horticultural Crops and their Management", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AGE-63", "name": "Weed Management", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mba",
+      "name": "Master of Business Administration",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MBA201", "name": "Business Environment & Legal Aspect of Business", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA202", "name": "Human Resource Management", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA203", "name": "Business Research Methods", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA204", "name": "Financial Management & Corporate Finance", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA205", "name": "Operations Management", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA206", "name": "Quantitative Techniques for Managers", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA207", "name": "Digital Marketing & E Commerce", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MBA208", "name": "Management Information Systems", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "MBA-401", "name": "Emerging Technologies in Global Business Environment", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAHR03", "name": "HR Analytics", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAHR04", "name": "Performance & Reward Management", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAHR05", "name": "International HRM", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAMK03", "name": "B2B and Services Marketing", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAMK04", "name": "Sales and Retail Management", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAMK05", "name": "Social Media and Web Analytics", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAFM03", "name": "Financial Derivatives", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAFM04", "name": "Foreign Exchange and Risk Management", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAFM05", "name": "Financial and Credit Risk Analytics", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAIT03", "name": "Data Base Management System", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAIT04", "name": "Cloud Computing for Business", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MBAIT05", "name": "Business Data Warehousing & Data Mining", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bba",
+      "name": "Bachelor of Business Administration",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "F010201T(A)", "name": "Organisational Behavior", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010201T(B)", "name": "Business Finance", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010202T(A)", "name": "Human Resource Development", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010202T(B)", "name": "Marketing Theory and Practices", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010203T(A)", "name": "Business Mathematics", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010203T(B)", "name": "Advertising Management", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "F010401T(A)", "name": "Supply Chain Management", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010401T(B)", "name": "Research Methodology", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010402T(A)", "name": "Specialised Accounting", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010402T(B)", "name": "Consumer Behaviour", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010403T(A)", "name": "Investment Analysis & Portfolio Management", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010403T(B)", "name": "Company Law", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "F010601T (A)", "name": "Project Management", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010601T (B)", "name": "Goods & Service Tax", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010602T (A)", "name": "Auditing", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010602T (B)", "name": "International Trade", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010603T (A)", "name": "Strategic Management", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "F010603T (B)", "name": "Training and Development", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bca",
+      "name": "Bachelor of Computer Applications",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BCA-21", "name": "C Programming", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-22", "name": "Digital Electronics & Computer Organization", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-23", "name": "Organization Behavior", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-24", "name": "Financial Accounting & Management", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-25", "name": "Mathematics -II", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BCA-41", "name": "Computer Graphics & Multimedia Application", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-42", "name": "Operating System", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-43", "name": "Software Engineering", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-44", "name": "Optimization Techniques", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-45", "name": "Mathematics-III", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BCA-61", "name": "Computer Network Security", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-62", "name": "Information System: Analysis Design & Implementation", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-63", "name": "E-Commerce", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BCA-64", "name": "Knowledge Management", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mca",
+      "name": "Master of Computer Applications",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MCA-21", "name": "Theory of Automata & Formal Languages", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MCA-22", "name": "Object Oriented Programming", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MCA-23", "name": "Operating Systems", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MCA-24", "name": "Database Management Systems", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MCA-25", "name": "Data Structures & Analysis of Algorithms", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MAC-21", "name": "Cyber Security", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "MCA-42", "name": "Data Warehousing & Data Mining", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MCA-48", "name": "Internet of Things", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MCA-55", "name": "Deep Learning", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diploma",
+      "name": "Diploma in Engineering",
+      "branches": [
+        {
+          "id": "me",
+          "name": "Mechanical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DME-21", "name": "Applied Mechanics", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-22", "name": "General Engineering", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DDW-21", "name": "Engineering Drawing-II", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DME-41", "name": "Refrigeration and Air Conditioning", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-42", "name": "Hydraulics and Pneumatics", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-43", "name": "Computer Aided Design and Manufacturing", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DAS-43", "name": "Environmental Studies", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "DME-61", "name": "Industrial Engineering", "Date": "2026-04-09", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-62", "name": "Metrology and Measuring Instruments.", "Date": "2026-04-10", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-63", "name": "CNC Machines and Automation", "Date": "2026-04-11", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-64", "name": "Tool Engineering", "Date": "2026-04-13", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DME-65", "name": "Automobile Maintenance, Servicing & Repair", "Date": "2026-04-13", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce",
+          "name": "Civil Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DEM-21", "name": "Basic Of Mechanical and Electrical Engg.", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DCE-41", "name": "Highway Engineering", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCE-42", "name": "Irrigation Engineering", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCE-43", "name": "Surveying - 1", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCE-44", "name": "Reinforced Cement Concrete Structures", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCE-45", "name": "RCC Drawing", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "DCE-61", "name": "Quantity Surveying and Valuation", "Date": "2026-04-09", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DCE-62", "name": "Construction Management, Accounts and Entrepreneurship Development", "Date": "2026-04-10", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DCE-63", "name": "Design of Steel Structure", "Date": "2026-04-11", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DCE-64", "name": "Steel Structure Drawing", "Date": "2026-04-13", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cs",
+          "name": "Computer Science",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DEE-23", "name": "Basic of Electrical & Electrical Engg", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-21", "name": "MULTIMEDIA & ANIMATION", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-22", "name": "Concept of Programming Using C", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DCS-41", "name": "Database Management System", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-42", "name": "Object Oriented Programming Using Java", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-43", "name": "Operating Systems", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-44", "name": "ECommerce -and Digital Marketing", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "DIM-61", "name": "Industrial Management and Entrepreneurship Development", "Date": "2026-04-09", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-61", "name": "Development of Android Applications", "Date": "2026-04-10", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-62", "name": "Cloud Computing", "Date": "2026-04-11", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DCS-01", "name": "Advanced JAVA", "Date": "2026-04-13", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ee",
+          "name": "Electrical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DMC-21", "name": "Basic of Mechanical and Civil Engineering", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DEE-41", "name": "Industrial Electronics and Control", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEE-42", "name": "Electrical Design, Drawing and Estimating-I", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEE-43", "name": "Power Plant Engineering", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEE-44", "name": "Transmission and Distribution of Electrical Power", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "DEE-61", "name": "Installation, Maintenance and Repair of Electrical Equipment", "Date": "2026-04-09", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEE-62", "name": "Electrical Design, Drawing and Estimating II", "Date": "2026-04-10", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEE-63", "name": "Utilization of Electrical Energy", "Date": "2026-04-11", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ec",
+          "name": "Electronics Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DEE-22", "name": "Electrical Engineering-1", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEC-22", "name": "Electronics Components and Devices", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEC-21", "name": "Analog Electronics", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DEC-41", "name": "Industrial Electronics and Transducers", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEC-42", "name": "Network Filters and Transmission Line", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEC-43", "name": "Electronic Instruments and Measurement", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DEC-44", "name": "Principles of Communication Engineering", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "DEC-61", "name": "Microwave Engineering", "Date": "2026-04-09", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEC-62", "name": "Microcontrollers and Embedded System", "Date": "2026-04-10", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEC-63", "name": "Wireless and Mobile Communication System", "Date": "2026-04-11", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEC-01", "name": "Control System", "Date": "2026-04-13", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "DEC-01", "name": "Repair and Maintenance of Buildings", "Date": "2026-04-13", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "all",
+          "name": "All Branches",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "DAS-23", "name": "Applied Physics-II", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DAS-22", "name": "Applied Mathematics-II", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "DAS-41", "name": "Communication Skill-II", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "DAS-42", "name": "Energy Conservation", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mtech",
+      "name": "M.Tech",
+      "branches": [
+        {
+          "id": "ctm",
+          "name": "Construction Technology & Management",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTCE-21", "name": "Foundation Design And Construction", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCE-22", "name": "Maintenance of Building Structures", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCE-201", "name": "Contracts and Legal Issues", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCE-211", "name": "Prestressed Concrete", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCE-221", "name": "Rural Construction Technology", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "se",
+          "name": "Structural Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTSE-21", "name": "Theory of elasticity and plasticity", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTSF-27", "name": "Advanced steel design", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTSE-201", "name": "Stability of structure", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTSE-211", "name": "Earthquake resistant design of structure", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "me",
+          "name": "Mechanical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTME-21", "name": "Computer Integrated Manufacturing", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTME-22", "name": "Advanced Mechanics of Solids", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTME-201", "name": "Advanced Welding Technology", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTME-211", "name": "Total Quality Management", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTME-221", "name": "Modern Manufacturing Process", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ee",
+          "name": "Electrical Engineering",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTEE-21", "name": "Microcontroller & ts Applications", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEE-22", "name": "Advanced Instrumentation Control", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEE-012", "name": "Power System Planning", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEE-015", "name": "Power System Optimization", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEE-017", "name": "Smart Grid", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ei",
+          "name": "Electronics & Instrumentation",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTEI-21", "name": "Industrial Automation and Control", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEI-22", "name": "Intelagent Instrumentation", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEI-201", "name": "Embedded Real Time Operating System", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEI-211", "name": "Display devices and technologies", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "ΜΤΕΙ-221", "name": "IOT for Industrial Application", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cs",
+          "name": "Computer Science",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTCS-21", "name": "Advanced Algorithm", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCS-22", "name": "Soft Computing", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCS-23", "name": "Human and Computer Interaction", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTCS-07", "name": "Data Preparation and Analysis", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ec",
+          "name": "Electronics & Communication",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTEC-21", "name": "Antenna and Radiation System", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEC-22", "name": "Advanced Digital Signal Processing", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEC-201", "name": "Internet of Things", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEC-211", "name": "Advanced Sattelite Communication", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MTEC-027", "name": "Advanced Wireless Network", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "all",
+          "name": "All Branches",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MTAC-21", "name": "Value Education", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba_bed",
+      "name": "B.A.B.Ed.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "Economics", "name": "Economics", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Hindi", "name": "Hindi", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "English", "name": "English", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Sanskrit", "name": "Sanskrit", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Learning and Teaching", "name": "Learning and Teaching", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Home Science", "name": "Home Science", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Curriculum Development & School", "name": "Curriculum Development & School", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Drawing & Painting", "name": "Drawing & Painting", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "History", "name": "History", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Political Science", "name": "Political Science", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Geography", "name": "Geography", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "Economics", "name": "Economics", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Hindi", "name": "Hindi", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "English", "name": "English", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Sanskrit", "name": "Sanskrit", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Education Technology & ITC", "name": "Education Technology & ITC", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Home Science", "name": "Home Science", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Creating an Inclusive School", "name": "Creating an Inclusive School", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Drawing & Painting", "name": "Drawing & Painting", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "History", "name": "History", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Political Science", "name": "Political Science", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Geography", "name": "Geography", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "Economics", "name": "Economics", "Date": "2026-04-15", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Hindi", "name": "Hindi", "Date": "2026-04-16", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "English", "name": "English", "Date": "2026-04-17", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Sanskrit", "name": "Sanskrit", "Date": "2026-04-18", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of Sanskrit", "name": "Pedagogy of Sanskrit", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Home Science", "name": "Home Science", "Date": "2026-04-20", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of Drawing & Painting", "name": "Pedagogy of Drawing & Painting", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Drawing & Painting", "name": "Drawing & Painting", "Date": "2026-04-21", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of English", "name": "Pedagogy of English", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "History", "name": "History", "Date": "2026-04-22", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of Hindi", "name": "Pedagogy of Hindi", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Political Science", "name": "Political Science", "Date": "2026-04-23", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of History", "name": "Pedagogy of History", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Geography", "name": "Geography", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of Political Science", "name": "Pedagogy of Political Science", "Date": "2026-04-24", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Home Science", "name": "Pedagogy of Home Science", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "Pedagogy of Geography", "name": "Pedagogy of Geography", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Economics", "name": "Pedagogy of Economics", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "Proficiency of English", "name": "Proficiency of English", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Proficiency of Hindi", "name": "Proficiency of Hindi", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bsc_bed",
+      "name": "B.Sc.B.Ed.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "Chemistry/computer Science", "name": "Chemistry/computer Science", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Physics/Botany", "name": "Physics/Botany", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Mathematics/Zoology", "name": "Mathematics/Zoology", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "Chemistry/computer Science", "name": "Chemistry/computer Science", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Physics/Botany", "name": "Physics/Botany", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Mathematics/Zoology", "name": "Mathematics/Zoology", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "Chemistry/computer Science", "name": "Chemistry/computer Science", "Date": "2026-04-15", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Physics/Botany", "name": "Physics/Botany", "Date": "2026-04-16", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Mathematics / Zoology", "name": "Mathematics / Zoology", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of General Science.", "name": "Pedagogy of General Science.", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Physical Science", "name": "Pedagogy of Physical Science", "Date": "2026-04-20", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Mathematics", "name": "Pedagogy of Mathematics", "Date": "2026-04-21", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Computer Science", "name": "Pedagogy of Computer Science", "Date": "2026-04-22", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Pedagogy of Biological Science", "name": "Pedagogy of Biological Science", "Date": "2026-04-23", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "Proficiency of English", "name": "Proficiency of English", "Date": "2026-04-17", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "Proficiency of Hindi", "name": "Proficiency of Hindi", "Date": "2026-04-18", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba_llb",
+      "name": "B.A.LL.B.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "BLA201", "name": "English for Law", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA202", "name": "Political Science -II", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA203", "name": "Theoretical Perspectives of Sociology", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA204", "name": "Law of Torts- II", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA205", "name": "Special Contracts [Sale of Goods Act, 1930, Indian Partnership Act, 1932, Limited Liability Partnership Act, 2008)", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "BLA401", "name": "ECONOMICS-II", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA402", "name": "Political Science - IV", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA403", "name": "History-l", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA404A", "name": "HINDI", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "BLA405", "name": "Constitutional Law-II", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "BLA601", "name": "Company Law", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA602", "name": "Public International Law-II", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA603", "name": "Family Law-II", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA604", "name": "Labour Law", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA605", "name": "Law of Crimes- I", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "8",
+              "subjects": [
+                { "code": "BLA801", "name": "Intellectual Property Laws", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA802", "name": "Environmental Laws", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA803", "name": "Mediation, Conciliation and Arbitration", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA804", "name": "Criminal Procedure Code - 1", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "BLA805", "name": "Interpretation Of Statutes", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llb",
+      "name": "LL.B.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "LA-201", "name": "Hindu Law", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-202", "name": "Revenue Laws", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-203", "name": "Contract-II", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-204", "name": "Constitution-II", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-205", "name": "Administrative Law", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "LA-401", "name": "Civil Procedure Code & Limitation Act", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LA-402", "name": "Professional Ethics & Law of Contempt of Courts", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LA-403", "name": "Labour Laws", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LA-404", "name": "Company Law and SEBI Act", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LA-405", "name": "Environmental Studies & Environmental Laws", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "6",
+              "subjects": [
+                { "code": "LA-601", "name": "Moot Court, Pre-Trial Preparations & Participation in Trail Proceedings", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-602", "name": "Election Laws", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-603", "name": "Criminology, Penology, Victimology & Treatment of Offender", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-604", "name": "Intellectual Property Rights, Copyrights & Trade Marks Act", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "LA-605", "name": "Banking Law", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "med",
+      "name": "M.Ed.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "MED-201", "name": "Philosophical Foundation of Education", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MED-202", "name": "Sociological Foundation of Education", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MED-203", "name": "Curriculum Studies", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "MED-204", "name": "Teacher Education-1- Conceptual Frame work", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "MED-401", "name": "Guidance & Counselling", "Date": "2026-04-25", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "MFD-402", "name": "Educational Technology", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "msc_ag",
+      "name": "M.Sc.(Ag)",
+      "branches": [
+        {
+          "id": "agronomy",
+          "name": "Agronomy",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "AST-503", "name": "Computer Application in Agriculture", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AGR-504", "name": "Principles & Practices of Water Management", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AGR-505", "name": "Agronomy of Oil Seed, Fibre and Sugar Crops", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "AGR-506", "name": "Crop Production in Problem Soils", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "AGR-510", "name": "Agronomy of Fodder & Forage Crops", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "horticulture",
+          "name": "Horticulture",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "AST-503", "name": "Computer Application in Agriculture", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "HORT-504", "name": "Production Technology of Warm Season Vegetables", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "HORT-505", "name": "Subtropical & Temperate Fruit Production", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "HORT-506", "name": "Commercial Floriculture", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            },
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "Hort-510", "name": "Post Harvest Technology for Horticulture Crops", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pgdca",
+      "name": "PGDCA",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "1",
+              "subjects": [
+                { "code": "PGDCA-11", "name": "Introduction to Information Technology", "Date": "2026-04-24", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDCA-12", "name": "Operating System", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDCA-13", "name": "DBMS", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDCA-14", "name": "Programming in C and Data structure", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDCA-15", "name": "Introduction to Computer Network and E-Commerce", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDCA-16", "name": "Software Engineering", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg_diploma_yoga",
+      "name": "P.G. Diploma in Yoga",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "1",
+              "subjects": [
+                { "code": "PGDYT-11", "name": "Foundation of Yoga", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDYT-12", "name": "Practical & Professional Ethics", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDYT-13", "name": "Psychology and Health", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "PGDYT-14", "name": "Yoga Therapy", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b_lib",
+      "name": "B.Lib.",
+      "branches": [
+        {
+          "id": "core",
+          "name": "Core",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "A190201T", "name": "Management of Libraries and Information Centers", "Date": "2026-04-25", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "A190202T", "name": "Information Sources and Services", "Date": "2026-04-27", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "A190203T", "name": "Information Processing and Retrieval", "Date": "2026-04-28", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "A190204T", "name": "Library and Information Technology", "Date": "2026-04-29", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" },
+                { "code": "A190205P", "name": "Library and Information Technology-Practical", "Date": "2026-04-30", "startTime": "09:30 AM", "endTime": "12:30 PM", "shift": "M" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "name": "LL.M.",
+      "branches": [
+        {
+          "id": "prev_year",
+          "name": "Previous Year",
+          "semesters": [
+            {
+              "id": "2",
+              "subjects": [
+                { "code": "LLM201", "name": "Law Governing the Communities", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LLM202", "name": "Jurisprudence relating to compensation", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LLM203", "name": "Concept of Justice", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LLM204", "name": "Research Design", "Date": "2026-04-30", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "final_year",
+          "name": "Final Year",
+          "semesters": [
+            {
+              "id": "4",
+              "subjects": [
+                { "code": "LLM405", "name": "Offences against Property, Women and Reputation", "Date": "2026-04-27", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LLM406", "name": "Indian Regulatory System", "Date": "2026-04-28", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" },
+                { "code": "LLM407", "name": "Juvenile Delinguency", "Date": "2026-04-29", "startTime": "01:30 PM", "endTime": "04:30 PM", "shift": "E" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,148 +1,104 @@
-# TimeTable - Academic Schedule & Assignment Management System
+# JSU Student Portal (`stu01` + `TimeTable`)
 
-A modern web application for managing academic timetables, exam schedules, and assignments. Built with React, Vite, and Redux for efficient state management.
+A full-stack campus examination, career intelligence, and student collaboration monorepo built with **React + Vite + Tailwind CSS + TanStack React Query** (`frontend/`) and **Node.js + Express + TypeScript + PostgreSQL (Prisma) + Redis** (`backend/`).
 
-## Features
+---
 
-- **Timetable Management**: View and manage course timetables organized by course, branch, and semester
-- **Exam Schedule**: Display exam datesheet with calendar view integration
-- **History Tracking**: View historical records of schedules and assignments
-- **Responsive Design**: Works seamlessly on desktop and mobile devices with Tailwind CSS
-- **State Management**: Redux for predictable state management
+## 1. Problem Statement & Features
 
-## Tech Stack
+| Feature | Problem Solved | Key Capabilities |
+|---|---|---|
+| **Live Exam Timetable** (`/timetable`, `/:course/:branch/:sem`) | Students struggle with static PDFs and unclear exam dates across sessions. | Course → Branch → Semester popup flow, session slider (`< >`), smart month filtering (hides empty months), live countdowns, `Total exams` & `Total months` counters, Share button. |
+| **Daily Campus Exam Stats** (`GET /api/v1/timetables/stats/today`) | Counting campus-wide exams on the client requires heavy multi-course fetches. | PostgreSQL `daily_exam_stats` snapshot + midnight auto-refresh job + Redis cache returns today's total/morning/evening exam counts in milliseconds. |
+| **Notifications & Circulars** (`/notifications` + Timetable Bell) | Urgent schedule changes and circulars get lost in chat groups. | Branch/semester-scoped alerts in the timetable bell + college-wide feed with category dots (**Red** Emergency, **Green** Exam, **Blue** Update), source, and photo modal. |
+| **Job Updates** (`/jobs`) | Students miss campus/off-campus internship and job deadlines. | Admin-published job feed with instant Redis cache invalidation, search, pinned/urgent badges, and direct apply links. |
+| **TrustHire AI Analyzer** (`/trust-hire`, `POST /api/v1/analyze`) | Students apply to unverified companies or struggle to gauge skill fit. | Accepts pasted JD text or JD URL (SSRF-safe); analyzes company & reviews via Groq AI, stores search counts for admin review, and computes a fresh normalized skill match % on every run. |
+| **Project Partner Finder** (`/projects`, `/projects/create`) | Students have ideas but lack a central place to find teammates without login friction. | No-login project posting (max 3/IP/24h via Redis), role filters (`Frontend`, `Backend`, `Full Stack`, `Designer`, etc.), search, and contact details. |
+| **Lost & Found Portal** (`/lost-found`, `/lost-found/report`) | Lost campus belongings lack a structured verification & recovery channel. | No-login `LOST`/`FOUND` reporting (max 3/IP/24h), image preview, location/category filters, and private claim verification instructions. |
+| **Room Locator** (`/rooms`) | Students need campus building photos, room info, and roll-number seat lookup. | Building directory, roll-number seat search, and an Admin lock/unlock toggle (`Upcoming` when locked). |
+| **Help & Contacts** (`/help`) | Verified campus coordinator contacts for exam and academic support. | Configurable campus contacts managed directly from the Admin Console. |
+| **Assignments Generator** (`/assignments`, `/assignments/custom`) | Formatting university assignment cover pages manually is repetitive. | Custom cover page generator with `pdf-lib` PDF download. |
+| **Admin Control Panel** (`/admin/login`, `/admin/dashboard`) | Public no-login submissions require moderation and job/notice publishing. | Seeded JWT admin login, dashboard stats, timetable session & CSV management, project/item moderation, Room Locator lock toggle, TrustHire search insights, and instant job/notification publishing. |
 
-- **Frontend Framework**: React 19.1.1
-- **Build Tool**: Vite 5+
-- **State Management**: Redux Toolkit & React-Redux
-- **Styling**: Tailwind CSS 4.1.17
-- **PDF Generation**: PDF-lib, jsPDF, React-PDF, html2pdf.js
-- **Routing**: React Router DOM 7.9.5
-- **Animations**: Framer Motion
-- **Icons**: React Icons
-- **Utilities**: html2canvas, fontkit
+---
 
-##  Project Structure
+## 2. Architecture & Technology Decisions
 
-```
-src/
-├── components/
-│   ├── Home.jsx              # Landing page
-│   ├── TimeTable.jsx         # Timetable display component
-│   ├── History.jsx           # History/records view
-│   ├── Calender.jsx          # Calendar component for date selection
-│   ├── NotFound.jsx          # 404 page
-│   ├── assignments/
-│   │   ├── Assignment.jsx    # Assignment management
-│   │   └── CoverPageGenerator.jsx  # PDF cover page generator
-│   └── ...
-├── data/
-│   ├── datesheet.json        # Exam schedule data
-│   └── d1.txt               # Additional data
-├── redux/
-│   ├── store.js              # Redux store configuration
-│   └── dataSlice.js          # Redux slice for data state
-├── App.jsx                   # Main app component with routing
-├── main.jsx                  # Entry point
-└── index.css, App.css        # Global and component styles
+```text
+React SPA (frontend/)
+  ├── TanStack React Query (server state, caching, optimistic session transitions)
+  ├── Redux Toolkit (client state)
+  └── Axios HTTP Client (VITE_API_BASE_URL)
+          │
+          ▼  HTTPS REST (/api/v1)
+Express Modular Monolith (backend/)
+  ├── Routes -> Middleware (Zod, Helmet, CORS, JWT, Redis IP Rate Limiter) -> Controllers -> Services
+  ├── PostgreSQL + Prisma ORM (relational data + JSONB research reports)
+  ├── Redis (caching, token revocation, 3/day/IP posting limits; graceful Postgres fallback)
+  ├── Groq AI (TrustHire analysis)
+  └── Midnight Scheduler (DailyExamStat refresh)
 ```
 
-##  Getting Started
+### Why These Choices?
+- **Modular Monolith:** Independent modules (`auth`, `academic-sessions`, `timetable`, `csv-import`, `buildings`, `rooms`, `contacts`, `jobs`, `notifications`, `trust-hire`, `projects`, `lost-found`, `admin`) deploy as one Node service with zero microservice overhead.
+- **Redis with Graceful Fallback:** Caches hot public endpoints and enforces hashed-IP 24h posting limits, while falling back cleanly to PostgreSQL/in-memory if Redis is unavailable locally.
+- **React Query (`staleTime`):** Timetable/Session queries are cached for **1 month** (`30 days`) to avoid redundant fetches; **Notifications** and **Job Updates** use `staleTime: 0` for instant freshness on every visit.
+- **TrustHire Deduplication:** Exact duplicate JD descriptions reuse the stored company/JD research without re-calling Groq, while always recomputing the skill match against the newly submitted `candidateSkills`.
 
-### Prerequisites
+---
 
-- Node.js (v16 or higher)
-- npm or yarn
+## 3. Environment Variables & `.gitignore`
 
-### Installation
+Both `.env` files are ignored in `.gitignore` (`backend/.gitignore`, `frontend/.gitignore`, and root `.gitignore`). Never commit real secrets.
 
-1. Clone the repository
-```bash
-git clone <repository-url>
-cd TimeTable
+### Backend (`backend/.env` — see `backend/.env.example`)
+```env
+NODE_ENV=development
+PORT=5000
+APP_NAME=stu01
+API_PREFIX=/api/v1
+CORS_ORIGIN=http://localhost:5173
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/stu01?schema=public
+REDIS_URL=redis://localhost:6379
+JWT_SECRET=replace-with-a-very-long-random-secret-key-at-least-32-chars
+JWT_EXPIRES_IN=1d
+ADMIN_EMAIL=admin@jsu.edu
+ADMIN_PASSWORD=ChangeMeStrongPassword123!
+GROQ_API_KEY=
+GROQ_MODEL=llama-3.3-70b-versatile
 ```
 
-2. Install dependencies
-```bash
+### Frontend (`frontend/.env` — see `frontend/.env.example`)
+```env
+VITE_API_BASE_URL=http://localhost:5000/api/v1
+```
+
+---
+
+## 4. Setup, Running & Testing
+
+### Backend (`backend/`)
+```powershell
+cd backend
 npm install
+npx prisma generate
+npx prisma migrate dev --name init
+npm run prisma:seed
+npm run dev          # Starts API at http://localhost:5000 (Swagger at /api-docs)
 ```
 
-### Development
-
-Run the development server:
-```bash
-npm run dev
+**Run Backend Automated Tests (`Vitest + Supertest`):**
+```powershell
+cd backend
+npm run lint         # TypeScript strict check
+npm run build        # Compile to dist/
+npm test             # Runs tests/api.test.ts, tests/trust-hire.test.ts, tests/projects-items.test.ts
 ```
 
-The application will be available at `http://localhost:5173` (default Vite port)
-
-### Build
-
-Create a production build:
-```bash
-npm run build
+### Frontend (`frontend/`)
+```powershell
+cd frontend
+npm install
+npm run dev          # Starts Vite at http://localhost:5173
+npm run build        # Production bundle check
 ```
-
-Preview the production build:
-```bash
-npm run preview
-```
-
-### Linting
-
-Check code quality:
-```bash
-npm run lint
-```
-
-##  Usage
-
-### Viewing Timetables
-
-1. Navigate to the home page
-2. Select your course, branch, and semester
-3. View the timetable with integrated calendar
-
-### Managing Assignments
-
-1. Go to the Assignments section
-2. Create or select existing assignments
-3. Use the cover page generator to create professional PDF covers
-4. Export assignments as needed
-
-### Viewing History
-
-Access the History page to view past schedules and assignment records.
-
-##  Data Files
-
-- **datesheet.json**: Contains exam schedule data organized by courses, branches, and semesters
-- **data.txt**: General data storage
-- **d1.txt**: Additional reference data
-
-##  Customization
-
-### Styling
-
-The project uses Tailwind CSS for styling. Modify `index.css` and `App.css` for custom styles.
-
-### State Management
-
-Redux store is configured in `src/redux/store.js`. Use `dataSlice.js` for managing application data state.
-
-##  Storage
-
-The application uses browser's `localStorage` to persist student data:
-- Student details are saved and retrieved from `localStorage` with the key `studentData`
-
-##  License
-
-[Add your license here]
-
-##  Contributing
-
-[Add contribution guidelines here]
-
-##  Support
-
-[Add support contact information here]
